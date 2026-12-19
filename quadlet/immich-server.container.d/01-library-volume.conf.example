@@ -1,2 +1,5 @@
 [Container]
 Volume=/path/to/immich/library:/data:z
+# Optional (recommended since v4): cache for data Immich can re-download (e.g. reverse geocoding).
+# Uncomment and put it on fast, local storage.
+#Volume=/path/to/immich/cache:/cache:z
