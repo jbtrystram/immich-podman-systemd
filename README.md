@@ -1,6 +1,10 @@
 # immich-app podman + quadlet deployment
 
-⚠️ **Currently supported immich version: [v3.4.3](https://github.com/immich-app/immich/releases/tag/v3.4.3)** ⚠️
+⚠️ **Currently supported immich version: [v4.0.1](https://github.com/immich-app/immich/releases/tag/v4.0.1)** ⚠️
+
+> [!IMPORTANT]
+> Upgrading from Immich v3? The database moves to PostgreSQL 19 and needs a one-time upgrade step.
+> Follow the [v4 migration guide](./MIGRATION-v4.md) **before** starting the new units.
 
 
 This is a set of unit files to deploy immich through the podman-quadlet systemd generator
@@ -102,4 +106,8 @@ For deploying Immich in a Kubernetes environment, refer to the documentation in 
 
 To set up regular database backups, refer to the documentation in [`backup/README.md`](./backup/README.md).
 Note that immich already have a database backup mechanism integrated, that have been added since I wrote this.
+
+# Upgrading between major versions
+
+- Immich v3 → v4: see [MIGRATION-v4.md](./MIGRATION-v4.md)
 
