@@ -13,6 +13,7 @@ Image=ghcr.io/immich-app/immich-server:v4.0.1
 # If localtime is not set (e.g. Fedora CoreOS) : 
 # Volume=/usr/share/zoneinfo/Europe/Paris:/etc/localtime:ro
 Volume=/etc/localtime:/etc/localtime:ro
+Volume=immich-server-cache:/cache
 
 HealthCmd=["/bin/bash", "immich-healthcheck"]
 HealthStartPeriod=3m
